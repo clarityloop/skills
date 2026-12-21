@@ -1,0 +1,13 @@
+{
+  "name": "clarityloop",
+  "displayName": "ClarityLoop",
+  "version": "2.0.0",
+  "description": "Skills for self-reviews, manager reviews, peer feedback, 1:1s, difficult conversations, promotion readiness, calibration, people updates and survey results, with the ClarityLoop connector.",
+  "author": {
+    "name": "ClarityLoop"
+  },
+  "homepage": "https://www.clarityloop.com/free-resources/ai-skills",
+  "repository": "https://github.com/clarityloop/skills",
+  "license": "CC0-1.0",
+  "keywords": ["hr", "people", "performance-reviews", "feedback", "one-to-ones", "calibration", "surveys", "mcp"]
+}

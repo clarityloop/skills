@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clarityloop": {
+      "type": "http",
+      "url": "https://mcp.clarityloop.com/mcp"
+    }
+  }
+}
